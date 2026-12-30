@@ -1,0 +1,18 @@
+python/sglang/kernels/jit/csrc/kvcacheio/hicache.cuh
+  h_8b41127b925343 69-72
+python/sglang/kernels/ops/kvcache/hicache.py
+  h_8b41127b925343 15,23,31-40
+test/registered/unit/mem_cache/test_hicache_copy_rounds.py
+  h_8b41127b925343 5,14-17,19-22,24,30-33,37-45,49-50,52,55-56,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d4287b3e8feeb4f94c0532317c067716efc38acf",
+  "prompts": {},
+  "humans": {
+    "h_8b41127b925343": {
+      "author": "greensun0830 <50871695+greensun0830@users.noreply.github.com>"
+    }
+  }
+}
